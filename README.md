@@ -52,7 +52,7 @@
 
 
 
-[strawpage]( link )  ⸝  [web]( link )  ⸝ [any other website u want , replace with name]( link )
+https://scotthebird.straw.page
 
 
 
