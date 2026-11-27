@@ -26,9 +26,10 @@
 
 　
 
-  Scott : Koshchei ⠀⩊　  info　　۶ৎ  　9teen ♡  
+  Scott : Koshchei ⠀⩊　　۶ৎ  　9teen ♡  
   
-  info ,　DNI if under 4teen and fartsmellas relevant info　　 𑣲    eng / rus / ukr !! 
+  info ,　DNI if under 4teen and fartsmellas
+ relevant info　　 𑣲    eng / rus / ukr !! 
 
 
 
